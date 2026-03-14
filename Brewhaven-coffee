@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BrewHaven Coffee</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+    }
+    
+    body{
+    background:#0c0c0c;
+    color:white;
+    }
+    
+    /* Navbar */
+    
+    header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:#111;
+    }
+    
+    .logo{
+    font-size:22px;
+    font-weight:bold;
+    color:#e8c27a;
+    }
+    
+    nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:white;
+    font-size:15px;
+    }
+    
+    .nav-buttons button{
+    margin-left:10px;
+    padding:8px 18px;
+    border-radius:20px;
+    border:none;
+    cursor:pointer;
+    }
+    
+    .signin{
+    background:transparent;
+    border:1px solid gray;
+    color:white;
+    }
+    
+    .order{
+    background:#c79a5c;
+    color:white;
+    }
+    
+    /* Hero Section */
+    
+    .hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:80px 80px;
+    }
+    
+    .small{
+    color:#b7b7b7;
+    margin-bottom:20px;
+    }
+    
+    h1{
+    font-size:55px;
+    line-height:1.2;
+    }
+    
+    h1 span{
+    color:#e8c27a;
+    }
+    
+    .desc{
+    margin-top:20px;
+    color:#c7c7c7;
+    max-width:500px;
+    }
+    
+    .buttons{
+    margin-top:30px;
+    }
+    
+    .buttons button{
+    padding:12px 22px;
+    border-radius:25px;
+    margin-right:10px;
+    cursor:pointer;
+    border:none;
+    }
+    
+    .explore{
+    background:#c79a5c;
+    color:white;
+    }
+    
+    .visit{
+    background:transparent;
+    border:1px solid gray;
+    color:white;
+    }
+    
+    /* Image */
+    
+    .image img{
+    width:380px;
+    }
+    </style>
+    
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+☕ BrewHaven
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Locations</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="nav-buttons">
+<button class="signin">Sign In</button>
+<button class="order">Order Online</button>
+</div>
+
+</header>
+
+
+<section class="hero">
+
+<div class="text">
+
+<p class="small">🌱 Ethically Sourced Beans</p>
+
+<h1>
+Artisan Coffee <br>
+<span>Crafted with Passion</span>
+</h1>
+
+<p class="desc">
+Discover single-origin coffees roasted to perfection in small batches
+for exceptional flavor. Experience the journey from bean to cup.
+</p>
+
+<div class="buttons">
+<button class="explore">Explore Our Blends</button>
+<button class="visit">Visit Our Cafe</button>
+</div>
+
+</div>
+
+
+<div class="image">
+
+<img src="coffee.jpg" alt="coffee">
+
+</div>
+
+</section>
+
+</body>
+</html>
